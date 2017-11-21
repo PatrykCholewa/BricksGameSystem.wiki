@@ -1,1 +1,1 @@
-Welcome to the BricksGameSystem wiki!
+[Javadoc]( javadoc/index.html )
