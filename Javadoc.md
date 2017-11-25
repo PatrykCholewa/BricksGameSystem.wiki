@@ -1,2 +1,2 @@
 
-[LINK]( javadoc/index.html )
+[LINK]( https://patrykcholewa.github.io/BricksGameSystem/javadoc )
