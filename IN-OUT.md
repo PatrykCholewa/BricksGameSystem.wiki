@@ -1,0 +1,6 @@
+- [x] Wyświetlanie listy ruchów
+- [x] Odtwarzanie przebiegu
+- [ ] Opcja cofania ruchu
+- [x] Archiwizacja historii ruchów do pliku
+- [x] Generacja wypełnienia setek pól na planszy
+- [ ] Usypianie procesu niegrającego w danym momencie
