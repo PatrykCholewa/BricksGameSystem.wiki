@@ -1,4 +1,4 @@
-|       Co?      |Kto?|
-|----------------|----|
-|game::          |PC  | 
-|graphics::      |PZ  | 
+    |       Co?      |Kto?|
+    |----------------|----|
+[x] |game::          |PC  | 
+[x] |graphics::      |PZ  | 
