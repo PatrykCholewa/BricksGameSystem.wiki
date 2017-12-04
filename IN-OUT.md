@@ -1,0 +1,4 @@
+- [x] Wyświetlanie listy ruchów
+- [x] Odtwarzanie przebiegu
+- [ ] Opcja cofania ruchu
+- [x] Archiwizacji historii ruchów do pliku
