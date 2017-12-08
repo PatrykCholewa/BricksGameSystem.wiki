@@ -78,7 +78,7 @@ __Sędzia__ komunikuje się z __Graczami__ za pomocą ich standardowych wejść 
     START
 <li>
         <b>Gracz</b> ma 0.5s na odpowiedź jaki ruch zamierza wykonać.
-        np. Wstawienie na <b>plaszę</b> prostokąta na <b>komórki</b>
+        np. Wstawienie na <b>plaszę</b> prostokąta (składającego się z dwóch kwadratów) na <b>komórki</b>
         (1,2) , (2,2).
           
     1x2_2x2
