@@ -1,1 +1,0 @@
-![Class Diagram](https://github.com/PatrykCholewa/BricksGameSystem/blob/master/docs/classDiagram.PNG)
