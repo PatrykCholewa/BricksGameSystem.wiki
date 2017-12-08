@@ -1,0 +1,1 @@
+![](https://github.com/PatrykCholewa/BricksGameSystem/blob/master/docs/diagrams/management.PNG)
