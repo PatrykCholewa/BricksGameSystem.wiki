@@ -1,1 +1,1 @@
-![User Manual](https://github.com/PatrykCholewa/BricksGameSystem/blob/master/docs/user_manual/instrukcja.pdf)
+[User Manual](https://github.com/PatrykCholewa/BricksGameSystem/blob/master/docs/user_manual/instrukcja.pdf)
