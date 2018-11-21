@@ -6,7 +6,7 @@
 - [ ] Usypianie procesu niegrającego w danym momencie
 ----------------------------------------------------------
 - [x] Ranking musi posiadać informacje, ile gracz ma:
-- wygranych, 
+    - wygranych, 
 - przegranych, 
 - błędów, 
 - wygranych normalnych,
