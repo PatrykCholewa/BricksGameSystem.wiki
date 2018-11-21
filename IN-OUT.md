@@ -7,7 +7,7 @@
 ----------------------------------------------------------
 - [x] Ranking musi posiadać informacje, ile gracz ma:
     - wygranych, 
-- przegranych, 
-- błędów, 
-- wygranych normalnych,
+    - przegranych, 
+    - błędów, 
+    - wygranych normalnych,
 - [x] Opóźnienie procesu jako parametr czasowy
